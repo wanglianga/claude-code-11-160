@@ -1,0 +1,21 @@
+services:
+  continuity-system:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: continuity-system:1.0.0
+    container_name: continuity-system
+    ports:
+      - "8000:8000"
+    environment:
+      # SQLite 数据库文件放在持久化卷中；首次启动自动播种虚构剧本与 6 个演示账号
+      DATABASE_URL: sqlite:////app/data/continuity.db
+      CONTINUITY_STATIC_DIR: /app/frontend/dist
+      CONTINUITY_SEED: "1"
+    volumes:
+      - continuity-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  continuity-data:
+    name: continuity-data

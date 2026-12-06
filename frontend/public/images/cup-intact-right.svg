@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+  <rect width="900" height="560" fill="#f4ecd9"/>
+  <rect x="0" y="0" width="900" height="74" fill="#22304a"/>
+  <text x="40" y="48" font-size="30" font-weight="800" fill="#f5ead6">连续性示意 · 伤前 PRE</text>
+  <text x="860" y="48" text-anchor="end" font-size="20" fill="#f2b65c">S03-PRE-R04 / R05 · 道具组 + 场记</text>
+
+  <!-- left: hand + intact cup -->
+  <g transform="translate(70,110)">
+    <rect x="0" y="0" width="470" height="400" rx="18" fill="#fffaf0" stroke="#d8c9a8" stroke-width="3"/>
+    <!-- arm/sleeve -->
+    <path d="M60 360 q40 -120 150 -150" stroke="#e9e2d2" stroke-width="58" fill="none" stroke-linecap="round"/>
+    <path d="M60 360 q40 -120 150 -150" stroke="#c9bfa6" stroke-width="58" fill="none" stroke-linecap="round" opacity="0.35"/>
+    <!-- hand -->
+    <g transform="translate(205,196)">
+      <path d="M0 40 q-6 -46 26 -58 q34 -12 52 14 q10 16 2 40 l-8 34 q-8 26 -38 26 q-30 0 -38 -26 z" fill="#e8c39e" stroke="#c99b72" stroke-width="3"/>
+      <!-- fingers wrapping cup -->
+      <path d="M30 -6 q26 -10 44 6" stroke="#c99b72" stroke-width="4" fill="none"/>
+    </g>
+    <!-- intact celadon cup -->
+    <g transform="translate(238,120)">
+      <path d="M0 56 h150 l-16 118 a58 58 0 0 1 -118 0 z" fill="#a9cfc7" stroke="#5d857b" stroke-width="4"/>
+      <path d="M0 56 h150 l-4 30 h-142 z" fill="#bfe0d8" opacity="0.7"/>
+      <ellipse cx="75" cy="56" rx="75" ry="17" fill="#d8efe8" stroke="#5d857b" stroke-width="4"/>
+      <ellipse cx="75" cy="56" rx="60" ry="11" fill="#8a5a33"/>
+      <path d="M150 78 q58 8 50 56 q-6 42 -50 38" fill="none" stroke="#7fa99f" stroke-width="14" stroke-linecap="round"/>
+      <!-- steam -->
+      <path d="M48 18 q-12 -26 8 -42 M82 16 q-10 -24 10 -40 M112 18 q-8 -22 10 -38"
+            stroke="#eef7f3" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <!-- highlight -->
+      <path d="M30 92 q-6 60 10 96" stroke="#e6f4ef" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.8"/>
+    </g>
+    <!-- label callouts -->
+    <g font-size="20" fill="#22304a">
+      <line x1="150" y1="120" x2="120" y2="70" stroke="#c94f4f" stroke-width="2.5"/>
+      <text x="40" y="60" font-weight="700" fill="#c94f4f">① 右手（无伤痕妆）</text>
+      <line x1="330" y1="150" x2="420" y2="110" stroke="#2f7d6b" stroke-width="2.5"/>
+      <text x="330" y="100" font-weight="700" fill="#2f7d6b">② 完整青瓷杯 · 无裂无缺</text>
+      <line x1="330" y1="300" x2="420" y2="330" stroke="#8a5a33" stroke-width="2.5"/>
+      <text x="300" y="356" font-weight="700" fill="#8a5a33">③ 杯柄朝右 · 右手握持</text>
+    </g>
+  </g>
+
+  <!-- right: checklist -->
+  <g transform="translate(570,110)">
+    <rect x="0" y="0" width="290" height="400" rx="18" fill="#22304a"/>
+    <text x="28" y="52" font-size="24" font-weight="800" fill="#f2b65c">开拍前核对（伤前）</text>
+    <g font-size="19" fill="#f5ead6">
+      <g transform="translate(28,86)">
+        <circle cx="14" cy="14" r="14" fill="#4caf7d"/><path d="M7 14 l5 6 l10 -12" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        <text x="40" y="21">林岚右手完好</text>
+      </g>
+      <g transform="translate(28,140)">
+        <circle cx="14" cy="14" r="14" fill="#4caf7d"/><path d="M7 14 l5 6 l10 -12" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        <text x="40" y="21">针织衫右袖口干净</text>
+      </g>
+      <g transform="translate(28,194)">
+        <circle cx="14" cy="14" r="14" fill="#4caf7d"/><path d="M7 14 l5 6 l10 -12" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        <text x="40" y="21">大衣五扣齐全</text>
+      </g>
+      <g transform="translate(28,248)">
+        <circle cx="14" cy="14" r="14" fill="#4caf7d"/><path d="M7 14 l5 6 l10 -12" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        <text x="40" y="21">青瓷杯完整热茶</text>
+      </g>
+      <g transform="translate(28,302)">
+        <circle cx="14" cy="14" r="14" fill="#4caf7d"/><path d="M7 14 l5 6 l10 -12" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        <text x="40" y="21">动作：右手持杯</text>
+      </g>
+    </g>
+    <rect x="28" y="350" width="234" height="34" rx="8" fill="#f2b65c"/>
+    <text x="145" y="373" text-anchor="middle" font-size="18" font-weight="700" fill="#22304a">剧情状态 PRE · 可建立可拍摄</text>
+  </g>
+</svg>

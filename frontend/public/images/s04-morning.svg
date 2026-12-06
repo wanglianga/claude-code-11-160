@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="m-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7d9a0"/><stop offset="1" stop-color="#e8a860"/>
+    </linearGradient>
+    <linearGradient id="m-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2c1e"/><stop offset="1" stop-color="#241a12"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="560" fill="url(#m-wall)"/>
+  <!-- morning door light -->
+  <rect x="60" y="80" width="220" height="400" rx="8" fill="url(#m-sky)"/>
+  <rect x="60" y="80" width="220" height="400" rx="8" fill="none" stroke="#1a120b" stroke-width="8"/>
+  <line x1="170" y1="80" x2="170" y2="480" stroke="#1a120b" stroke-width="6"/>
+  <!-- light beams -->
+  <path d="M280 120 L620 300 L620 420 L280 360 Z" fill="#ffd98a" opacity="0.12"/>
+  <!-- counter -->
+  <rect x="280" y="360" width="560" height="40" rx="6" fill="#5a4128"/>
+  <rect x="320" y="400" width="22" height="120" fill="#3e2c1a"/>
+  <rect x="780" y="400" width="22" height="120" fill="#3e2c1a"/>
+  <!-- paper box with shards -->
+  <g transform="translate(330,290)">
+    <path d="M0 40 L120 40 L108 110 L12 110 Z" fill="#b98a52" stroke="#8a6234" stroke-width="3"/>
+    <path d="M0 40 L20 14 L140 14 L120 40 Z" fill="#cda06a" stroke="#8a6234" stroke-width="3"/>
+    <path d="M30 20 l26 10 -14 20 -28 -10 z" fill="#a9cfc7" stroke="#5d857b" stroke-width="2"/>
+    <path d="M70 16 l22 8 -12 18 -24 -8 z" fill="#bfe0d8" stroke="#5d857b" stroke-width="2"/>
+    <path d="M52 44 l18 7 -10 15 -20 -7 z" fill="#9cc4bb" stroke="#5d857b" stroke-width="2"/>
+  </g>
+  <!-- first aid kit + ointment -->
+  <g transform="translate(500,300)">
+    <rect x="0" y="20" width="86" height="60" rx="8" fill="#f0f0ea" stroke="#b9b9ae" stroke-width="3"/>
+    <rect x="34" y="34" width="18" height="32" fill="#c94f4f"/>
+    <rect x="27" y="41" width="32" height="18" fill="#c94f4f"/>
+    <rect x="100" y="34" width="16" height="46" rx="6" fill="#e8e2d2" stroke="#b9b9ae" stroke-width="2" transform="rotate(12 108 57)"/>
+    <rect x="102" y="30" width="12" height="12" rx="3" fill="#c94f4f" transform="rotate(12 108 36)"/>
+  </g>
+  <!-- envelope on counter left -->
+  <g transform="translate(640,300) rotate(3)">
+    <rect x="0" y="0" width="120" height="72" rx="4" fill="#e7d3a3" stroke="#a9854c" stroke-width="3"/>
+    <path d="M3 6 L60 44 L117 6" fill="none" stroke="#a9854c" stroke-width="3"/>
+  </g>
+  <!-- Lin Lan: gauzed right hand, left hand arranging -->
+  <g transform="translate(430,120)">
+    <circle cx="70" cy="56" r="28" fill="#e8c39e"/>
+    <path d="M42 52 q28 -44 56 0 q-4 -18 -28 -18 q-24 0 -28 18z" fill="#241a12"/>
+    <path d="M34 200 q0 -100 36 -100 q36 0 36 100 z" fill="#b9c4cc"/>
+    <!-- left hand (viewer right) reaching box -->
+    <path d="M96 120 q70 30 96 120" stroke="#b9c4cc" stroke-width="22" fill="none" stroke-linecap="round"/>
+    <circle cx="196" cy="246" r="13" fill="#e8c39e"/>
+    <!-- right arm with gauze resting -->
+    <path d="M44 124 q-30 70 -10 150" stroke="#b9c4cc" stroke-width="22" fill="none" stroke-linecap="round"/>
+    <g transform="translate(24,262)">
+      <rect x="-14" y="-10" width="44" height="34" rx="12" fill="#f5f2ea" stroke="#cfcabb" stroke-width="2"/>
+      <line x1="-8" y1="-2" x2="24" y2="18" stroke="#d8d3c4" stroke-width="2"/>
+      <line x1="2" y1="-8" x2="30" y2="8" stroke="#d8d3c4" stroke-width="2"/>
+    </g>
+  </g>
+  <text x="450" y="530" text-anchor="middle" font-size="21" font-weight="700" fill="#f5ead6">S04 清晨余波 · 次日 06:50：纱布右手、左手收碎片、信封仍在柜台（延续而非沿用昨日猜测）</text>
+</svg>

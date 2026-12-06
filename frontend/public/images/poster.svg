@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <radialGradient id="pg-bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0%" stop-color="#2c3a55"/>
+      <stop offset="60%" stop-color="#1b2436"/>
+      <stop offset="100%" stop-color="#101623"/>
+    </radialGradient>
+    <linearGradient id="pg-cup" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bfe0d8"/>
+      <stop offset="100%" stop-color="#7fa99f"/>
+    </linearGradient>
+    <radialGradient id="pg-lamp" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd98a" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f2b65c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="560" fill="url(#pg-bg)"/>
+  <circle cx="450" cy="250" r="260" fill="url(#pg-lamp)"/>
+  <!-- rain -->
+  <g stroke="#7d93b8" stroke-width="2" stroke-linecap="round" opacity="0.5">
+    <line x1="90" y1="60" x2="78" y2="96"/><line x1="170" y1="40" x2="158" y2="76"/>
+    <line x1="740" y1="50" x2="728" y2="86"/><line x1="820" y1="90" x2="808" y2="126"/>
+    <line x1="120" y1="300" x2="108" y2="336"/><line x1="790" y1="300" x2="778" y2="336"/>
+    <line x1="60" y1="420" x2="48" y2="456"/><line x1="850" y1="430" x2="838" y2="466"/>
+  </g>
+  <!-- table -->
+  <rect x="180" y="400" width="540" height="26" rx="6" fill="#3a2c1e"/>
+  <rect x="220" y="426" width="24" height="110" fill="#2e2318"/>
+  <rect x="656" y="426" width="24" height="110" fill="#2e2318"/>
+  <!-- intact cup (left, whole) -->
+  <g transform="translate(330,250)">
+    <path d="M0 40 h120 l-14 90 a46 46 0 0 1 -92 0 z" fill="url(#pg-cup)" stroke="#5d857b" stroke-width="3"/>
+    <ellipse cx="60" cy="40" rx="60" ry="14" fill="#d8efe8" stroke="#5d857b" stroke-width="3"/>
+    <ellipse cx="60" cy="40" rx="48" ry="9" fill="#8a5a33"/>
+    <path d="M120 58 q46 6 40 44 q-5 34 -40 30" fill="none" stroke="#7fa99f" stroke-width="10" stroke-linecap="round"/>
+    <path d="M40 10 q-10 -22 6 -34 M70 8 q-8 -20 8 -32" stroke="#e8f4f0" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.8"/>
+  </g>
+  <!-- crack line + shard (right, broken motif) -->
+  <g transform="translate(560,270)">
+    <path d="M0 30 h96 l-10 70 a38 38 0 0 1 -76 0 z" fill="url(#pg-cup)" stroke="#5d857b" stroke-width="3" opacity="0.92"/>
+    <path d="M48 30 L40 62 L58 84 L46 118" stroke="#33504a" stroke-width="4" fill="none"/>
+    <path d="M10 120 l34 18 -26 26 -30 -16 z" fill="#a9cfc7" stroke="#5d857b" stroke-width="3"/>
+    <path d="M120 128 l26 10 -14 24 -28 -12 z" fill="#9cc4bb" stroke="#5d857b" stroke-width="3"/>
+    <path d="M-14 150 l18 8 -8 16 -20 -8 z" fill="#bfe0d8" stroke="#5d857b" stroke-width="2"/>
+  </g>
+  <!-- title -->
+  <text x="450" y="120" text-anchor="middle" font-size="64" font-weight="800" fill="#f5ead6" letter-spacing="14">灯下碎杯</text>
+  <text x="450" y="168" text-anchor="middle" font-size="24" fill="#f2b65c" letter-spacing="6">片场连续性工作系统 · 虚构剧本示意图</text>
+  <line x1="300" y1="190" x2="600" y2="190" stroke="#f2b65c" stroke-width="2" opacity="0.7"/>
+  <text x="450" y="500" text-anchor="middle" font-size="18" fill="#9fb0cc">伤前 · 右手 · 完整杯　⇄　伤后 · 左手 · 破杯　｜　故事顺序与拍摄日期分离</text>
+</svg>

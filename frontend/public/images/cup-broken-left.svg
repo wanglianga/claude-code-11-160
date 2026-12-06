@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+  <rect width="900" height="560" fill="#f4ecd9"/>
+  <rect x="0" y="0" width="900" height="74" fill="#4a2230"/>
+  <text x="40" y="48" font-size="30" font-weight="800" fill="#f5ead6">连续性示意 · 伤后 POST</text>
+  <text x="860" y="48" text-anchor="end" font-size="20" fill="#e88a8a">S03-POST-R04 / R05 · 道具组 + 场记</text>
+
+  <g transform="translate(70,110)">
+    <rect x="0" y="0" width="470" height="400" rx="18" fill="#fffaf0" stroke="#d8c9a8" stroke-width="3"/>
+    <!-- sleeve (different arm, left) -->
+    <path d="M410 360 q-40 -120 -150 -150" stroke="#e9e2d2" stroke-width="58" fill="none" stroke-linecap="round"/>
+    <path d="M410 360 q-40 -120 -150 -150" stroke="#c9bfa6" stroke-width="58" fill="none" stroke-linecap="round" opacity="0.35"/>
+    <!-- left hand -->
+    <g transform="translate(228,196) scale(-1,1)">
+      <path d="M0 40 q-6 -46 26 -58 q34 -12 52 14 q10 16 2 40 l-8 34 q-8 26 -38 26 q-30 0 -38 -26 z" fill="#e8c39e" stroke="#c99b72" stroke-width="3"/>
+      <!-- injury mark on right hand? here hand is left; show red mark on wrist/back -->
+    </g>
+    <!-- red injury on the other (right) hand resting lower -->
+    <g transform="translate(70,300)">
+      <path d="M0 30 q-4 -30 18 -38 q24 -8 36 10 q6 12 0 28 l-6 20 q-6 18 -26 18 q-20 0 -26 -18 z" fill="#e8c39e" stroke="#c99b72" stroke-width="3"/>
+      <path d="M14 12 q14 6 26 2" stroke="#c94f4f" stroke-width="6" stroke-linecap="round"/>
+      <path d="M16 22 q12 5 22 1" stroke="#d97070" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <!-- broken cup shard held in left hand (with handle) -->
+    <g transform="translate(210,150)">
+      <path d="M0 30 h110 l-12 86 a44 44 0 0 1 -86 0 z" fill="#a9cfc7" stroke="#5d857b" stroke-width="4"/>
+      <path d="M55 30 L46 66 L66 92 L52 118" stroke="#33504a" stroke-width="4" fill="none"/>
+      <path d="M0 30 h110 l-3 18 h-104 z" fill="#bfe0d8" opacity="0.7"/>
+      <!-- jagged missing rim -->
+      <path d="M-6 30 l14 -14 l12 10 l14 -16 l12 12 l14 -12 l12 14 l16 -10 l10 16 z"
+            fill="#fffaf0" stroke="#5d857b" stroke-width="3"/>
+      <!-- broken handle piece -->
+      <path d="M110 44 q44 4 38 40 q-4 30 -36 26" fill="none" stroke="#7fa99f" stroke-width="13" stroke-linecap="round"/>
+      <path d="M150 118 l22 10 -12 22 -24 -10 z" fill="#9cc4bb" stroke="#5d857b" stroke-width="3"/>
+    </g>
+    <!-- scattered shards + tea stain on table -->
+    <ellipse cx="250" cy="372" rx="150" ry="16" fill="#8a5a33" opacity="0.25"/>
+    <path d="M120 356 l30 14 -24 22 -28 -14 z" fill="#bfe0d8" stroke="#5d857b" stroke-width="2.5"/>
+    <path d="M330 350 l34 12 -18 26 -32 -14 z" fill="#a9cfc7" stroke="#5d857b" stroke-width="2.5"/>
+    <path d="M250 360 l20 8 -12 18 -22 -8 z" fill="#9cc4bb" stroke="#5d857b" stroke-width="2"/>
+    <!-- callouts -->
+    <g font-size="20" fill="#22304a">
+      <line x1="150" y1="320" x2="110" y2="280" stroke="#c94f4f" stroke-width="2.5"/>
+      <text x="30" y="270" font-weight="700" fill="#c94f4f">③ 右手红痕妆 · 缩回护身前</text>
+      <line x1="330" y1="170" x2="420" y2="120" stroke="#2f7d6b" stroke-width="2.5"/>
+      <text x="300" y="110" font-weight="700" fill="#2f7d6b">① 破杯 · 杯口缺角有裂纹</text>
+      <line x1="300" y1="250" x2="420" y2="280" stroke="#8a5a33" stroke-width="2.5"/>
+      <text x="286" y="310" font-weight="700" fill="#8a5a33">② 左手持带杯柄残片</text>
+    </g>
+  </g>
+
+  <g transform="translate(570,110)">
+    <rect x="0" y="0" width="290" height="400" rx="18" fill="#4a2230"/>
+    <text x="28" y="52" font-size="24" font-weight="800" fill="#f2b65c">开拍前核对（伤后）</text>
+    <g font-size="19" fill="#f5ead6">
+      <g transform="translate(28,86)">
+        <circle cx="14" cy="14" r="14" fill="#c94f4f"/><path d="M7 14 l5 6 l10 -12" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        <text x="40" y="21">右手烫伤红痕妆</text>
+      </g>
+      <g transform="translate(28,140)">
+        <circle cx="14" cy="14" r="14" fill="#c94f4f"/><path d="M7 14 l5 6 l10 -12" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        <text x="40" y="21">右袖口茶水湿痕</text>
+      </g>
+      <g transform="translate(28,194)">
+        <circle cx="14" cy="14" r="14" fill="#c94f4f"/><path d="M7 14 l5 6 l10 -12" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        <text x="40" y="21">大衣缺第二颗扣</text>
+      </g>
+      <g transform="translate(28,248)">
+        <circle cx="14" cy="14" r="14" fill="#c94f4f"/><path d="M7 14 l5 6 l10 -12" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        <text x="40" y="21">青瓷杯破碎道具</text>
+      </g>
+      <g transform="translate(28,302)">
+        <circle cx="14" cy="14" r="14" fill="#c94f4f"/><path d="M7 14 l5 6 l10 -12" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        <text x="40" y="21">动作：左手持破杯</text>
+      </g>
+    </g>
+    <rect x="28" y="350" width="234" height="34" rx="8" fill="#e88a8a"/>
+    <text x="145" y="373" text-anchor="middle" font-size="18" font-weight="700" fill="#4a2230">剧情状态 POST · 与 PRE 分别建立</text>
+  </g>
+</svg>

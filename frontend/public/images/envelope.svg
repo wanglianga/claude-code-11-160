@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+  <rect width="900" height="560" fill="#f4ecd9"/>
+  <text x="450" y="50" text-anchor="middle" font-size="30" font-weight="800" fill="#22304a">泛黄信封 · 同一道具跨场共用（asset: letter-yellow）</text>
+
+  <!-- envelope drawing with orientation -->
+  <g transform="translate(250,120) rotate(-4)">
+    <rect x="0" y="0" width="400" height="240" rx="10" fill="#e7d3a3" stroke="#a9854c" stroke-width="4"/>
+    <path d="M4 10 L200 150 L396 10" fill="none" stroke="#a9854c" stroke-width="4"/>
+    <path d="M4 232 L150 120 M396 232 L250 120" stroke="#c2a468" stroke-width="3"/>
+    <rect x="150" y="150" width="100" height="64" rx="6" fill="#d9c089" stroke="#a9854c" stroke-width="2"/>
+    <text x="200" y="190" text-anchor="middle" font-size="26" fill="#6b4f24" font-weight="700">旧信</text>
+    <!-- stamp -->
+    <rect x="330" y="24" width="48" height="56" rx="4" fill="#b5504a" opacity="0.85"/>
+    <text x="354" y="58" text-anchor="middle" font-size="16" fill="#f5ead6">邮</text>
+  </g>
+  <!-- orientation arrow -->
+  <g>
+    <path d="M120 240 q-40 30 0 70" stroke="#2f7d6b" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M112 300 l10 16 l16 -10" stroke="#2f7d6b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="60" y="380" font-size="19" font-weight="700" fill="#2f7d6b">封口朝向必须逐场核对</text>
+  </g>
+
+  <!-- cross-scene chain -->
+  <g transform="translate(60,420)">
+    <line x1="60" y1="40" x2="780" y2="40" stroke="#b3925a" stroke-width="4"/>
+    <g font-size="17" font-weight="700" text-anchor="middle">
+      <g transform="translate(60,0)">
+        <circle cx="0" cy="40" r="22" fill="#22304a"/><text x="0" y="47" fill="#f5ead6">S01</text>
+        <text x="0" y="92" fill="#5a4128">放上柜台</text>
+      </g>
+      <g transform="translate(240,0)">
+        <circle cx="0" cy="40" r="22" fill="#22304a"/><text x="0" y="47" fill="#f5ead6">S02</text>
+        <text x="0" y="92" fill="#5a4128">柜台背景</text>
+      </g>
+      <g transform="translate(420,0)">
+        <circle cx="0" cy="40" r="22" fill="#c94f4f"/><text x="0" y="47" fill="#fff">S04</text>
+        <text x="0" y="92" fill="#c94f4f">清晨仍在 · 曾被漏报移动</text>
+      </g>
+      <g transform="translate(600,0)">
+        <circle cx="0" cy="40" r="22" fill="#22304a"/><text x="0" y="47" fill="#f5ead6">S05</text>
+        <text x="0" y="92" fill="#5a4128">可被林岚拿起</text>
+      </g>
+      <g transform="translate(780,0)">
+        <circle cx="0" cy="40" r="22" fill="#4caf7d"/><text x="0" y="47" fill="#fff">核</text>
+        <text x="0" y="92" fill="#2f7d6b">变化传播全链</text>
+      </g>
+    </g>
+  </g>
+</svg>

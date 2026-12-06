@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="n-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141d31"/><stop offset="1" stop-color="#24334f"/>
+    </linearGradient>
+    <radialGradient id="n-win" cx="50%" cy="45%" r="65%">
+      <stop offset="0" stop-color="#ffd98a"/><stop offset="1" stop-color="#d98e3f"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="560" fill="url(#n-sky)"/>
+  <!-- rain -->
+  <g stroke="#8aa2c8" stroke-width="2" stroke-linecap="round" opacity="0.45">
+    <line x1="60" y1="30" x2="48" y2="66"/><line x1="150" y1="20" x2="138" y2="56"/>
+    <line x1="760" y1="26" x2="748" y2="62"/><line x1="840" y1="60" x2="828" y2="96"/>
+    <line x1="40" y1="200" x2="28" y2="236"/><line x1="870" y1="220" x2="858" y2="256"/>
+  </g>
+  <!-- ground -->
+  <rect x="0" y="470" width="900" height="90" fill="#0e1422"/>
+  <ellipse cx="450" cy="500" rx="330" ry="26" fill="#f2b65c" opacity="0.12"/>
+  <!-- shop building -->
+  <rect x="120" y="120" width="660" height="360" rx="8" fill="#2b2118" stroke="#4a3826" stroke-width="4"/>
+  <!-- awning -->
+  <path d="M100 120 L800 120 L770 176 L130 176 Z" fill="#7a2e2e"/>
+  <g fill="#f0e2c8">
+    <path d="M150 120 l-18 56 h40 z"/><path d="M250 120 l-18 56 h40 z"/>
+    <path d="M350 120 l-18 56 h40 z"/><path d="M450 120 l-18 56 h40 z"/>
+    <path d="M550 120 l-18 56 h40 z"/><path d="M650 120 l-18 56 h40 z"/>
+    <path d="M750 120 l-18 56 h40 z"/>
+  </g>
+  <!-- sign -->
+  <rect x="330" y="60" width="240" height="52" rx="8" fill="#3a2c1e" stroke="#f2b65c" stroke-width="3"/>
+  <text x="450" y="96" text-anchor="middle" font-size="30" font-weight="700" fill="#f2b65c" letter-spacing="10">岚记面馆</text>
+  <!-- warm window / counter -->
+  <rect x="170" y="210" width="560" height="200" rx="6" fill="url(#n-win)"/>
+  <rect x="170" y="210" width="560" height="200" rx="6" fill="none" stroke="#4a3826" stroke-width="6"/>
+  <line x1="450" y1="210" x2="450" y2="410" stroke="#4a3826" stroke-width="6"/>
+  <!-- hanging lamp inside -->
+  <line x1="450" y1="210" x2="450" y2="246" stroke="#2b2118" stroke-width="4"/>
+  <path d="M420 246 h60 l-12 26 h-36 z" fill="#f2b65c"/>
+  <circle cx="450" cy="286" r="46" fill="#ffe2a8" opacity="0.35"/>
+  <!-- counter -->
+  <rect x="170" y="360" width="560" height="50" fill="#5a4128"/>
+  <!-- figure Lin Lan behind counter -->
+  <g transform="translate(330,250)">
+    <circle cx="40" cy="26" r="20" fill="#e8c39e"/>
+    <path d="M20 24 q20 -34 40 0 q-4 -14 -20 -14 q-16 0 -20 14z" fill="#241a12"/>
+    <path d="M14 96 q0 -52 26 -52 q26 0 26 52 z" fill="#e9e2d2"/>
+    <path d="M18 96 q-2 -40 22 -44 l0 44 z" fill="#2f4a5a"/>
+    <!-- right arm holding cup -->
+    <path d="M62 56 q34 6 46 34" stroke="#e8c39e" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <g transform="translate(104,78)">
+      <path d="M0 0 h34 l-5 26 a14 14 0 0 1 -24 0 z" fill="#a9cfc7" stroke="#5d857b" stroke-width="2"/>
+      <ellipse cx="17" cy="0" rx="17" ry="5" fill="#d8efe8" stroke="#5d857b" stroke-width="2"/>
+    </g>
+  </g>
+  <!-- envelope on counter left -->
+  <g transform="translate(560,330) rotate(-6)">
+    <rect x="0" y="0" width="96" height="58" rx="3" fill="#e7d3a3" stroke="#b3925a" stroke-width="2"/>
+    <path d="M0 4 L48 38 L96 4" fill="none" stroke="#b3925a" stroke-width="2.5"/>
+  </g>
+  <!-- door with bell -->
+  <rect x="700" y="230" width="60" height="180" rx="4" fill="#33261a" stroke="#4a3826" stroke-width="4"/>
+  <circle cx="730" cy="222" r="7" fill="#f2b65c"/>
+  <text x="450" y="540" text-anchor="middle" font-size="18" fill="#9fb0cc">S01 夜雨归店 · 21:40　｜　示意图：暖窗、柜台、右手持完整杯、柜台左侧泛黄信封</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+  <rect width="900" height="560" fill="#f4ecd9"/>
+  <text x="450" y="52" text-anchor="middle" font-size="32" font-weight="800" fill="#22304a">周远深灰大衣 · 纽扣连续性对照（同一资产 coat-zhou）</text>
+
+  <!-- LEFT: complete 5 buttons -->
+  <g transform="translate(60,90)">
+    <rect x="0" y="0" width="380" height="430" rx="18" fill="#fffaf0" stroke="#d8c9a8" stroke-width="3"/>
+    <rect x="0" y="0" width="380" height="56" rx="18" fill="#2f4a5a"/>
+    <rect x="0" y="30" width="380" height="26" fill="#2f4a5a"/>
+    <text x="190" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#f5ead6">伤前 PRE / S02 · 五扣齐全</text>
+    <!-- coat body -->
+    <path d="M190 70 L96 110 L70 400 L150 400 L190 250 L230 400 L310 400 L284 110 Z" fill="#4a4f58" stroke="#2e333b" stroke-width="4"/>
+    <!-- lapels -->
+    <path d="M190 70 L150 150 L190 210 L230 150 Z" fill="#5a606b" stroke="#2e333b" stroke-width="3"/>
+    <path d="M190 210 L190 400" stroke="#2e333b" stroke-width="4"/>
+    <!-- buttons right placket (viewer left? place on center-right) -->
+    <g fill="#d8c9a8" stroke="#8a7a55" stroke-width="2">
+      <circle cx="206" cy="150" r="11"/><circle cx="206" cy="200" r="11"/>
+      <circle cx="206" cy="250" r="11"/><circle cx="206" cy="300" r="11"/><circle cx="206" cy="350" r="11"/>
+    </g>
+    <g stroke="#8a7a55" stroke-width="2">
+      <line x1="201" y1="150" x2="211" y2="150"/><line x1="201" y1="200" x2="211" y2="200"/>
+      <line x1="201" y1="250" x2="211" y2="250"/><line x1="201" y1="300" x2="211" y2="300"/>
+      <line x1="201" y1="350" x2="211" y2="350"/>
+    </g>
+    <!-- highlight second button -->
+    <circle cx="206" cy="200" r="20" fill="none" stroke="#4caf7d" stroke-width="4"/>
+    <text x="250" y="206" font-size="18" font-weight="700" fill="#2f7d6b">第二颗在 ✓</text>
+    <text x="190" y="424" text-anchor="middle" font-size="17" fill="#5a4128">S02-MAIN / S03-PRE-R03 要求：5 颗齐全、扣好 4 颗</text>
+  </g>
+
+  <!-- arrow -->
+  <g transform="translate(450,280)">
+    <path d="M-18 0 h36 M10 -12 l14 12 l-14 12" stroke="#c94f4f" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- RIGHT: missing second button -->
+  <g transform="translate(460,90)">
+    <rect x="0" y="0" width="380" height="430" rx="18" fill="#fffaf0" stroke="#d8c9a8" stroke-width="3"/>
+    <rect x="0" y="0" width="380" height="56" rx="18" fill="#4a2230"/>
+    <rect x="0" y="30" width="380" height="26" fill="#4a2230"/>
+    <text x="190" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#f5ead6">伤后 POST / S05 · 缺第二颗</text>
+    <path d="M190 70 L96 110 L70 400 L150 400 L190 250 L230 400 L310 400 L284 110 Z" fill="#4a4f58" stroke="#2e333b" stroke-width="4"/>
+    <path d="M190 70 L150 150 L190 210 L230 150 Z" fill="#5a606b" stroke="#2e333b" stroke-width="3"/>
+    <path d="M190 210 L190 400" stroke="#2e333b" stroke-width="4"/>
+    <g fill="#d8c9a8" stroke="#8a7a55" stroke-width="2">
+      <circle cx="206" cy="150" r="11"/>
+      <circle cx="206" cy="250" r="11"/><circle cx="206" cy="300" r="11"/><circle cx="206" cy="350" r="11"/>
+    </g>
+    <g stroke="#8a7a55" stroke-width="2">
+      <line x1="201" y1="150" x2="211" y2="150"/><line x1="201" y1="250" x2="211" y2="250"/>
+      <line x1="201" y1="300" x2="211" y2="300"/><line x1="201" y1="350" x2="211" y2="350"/>
+    </g>
+    <!-- missing button hole / threads at second position -->
+    <circle cx="206" cy="200" r="12" fill="#2e333b"/>
+    <g stroke="#c94f4f" stroke-width="2.5" stroke-linecap="round">
+      <line x1="198" y1="192" x2="214" y2="208"/><line x1="214" y1="192" x2="198" y2="208"/>
+      <path d="M200 214 q6 10 12 0" fill="none"/>
+    </g>
+    <circle cx="206" cy="200" r="22" fill="none" stroke="#c94f4f" stroke-width="4" stroke-dasharray="6 5"/>
+    <text x="246" y="206" font-size="18" font-weight="700" fill="#c94f4f">第二颗扯落 ✗</text>
+    <text x="190" y="424" text-anchor="middle" font-size="17" fill="#5a4128">S03-POST-R03 / S05-R02：缺扣必须延续，不得凭空恢复</text>
+  </g>
+</svg>

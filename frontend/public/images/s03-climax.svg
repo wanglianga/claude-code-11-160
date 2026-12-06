@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <radialGradient id="c-lamp" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffd98a" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f2b65c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="c-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a2236"/><stop offset="1" stop-color="#101623"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="560" fill="url(#c-bg)"/>
+  <circle cx="450" cy="180" r="300" fill="url(#c-lamp)"/>
+  <!-- hanging lamp -->
+  <line x1="450" y1="0" x2="450" y2="120" stroke="#0c101b" stroke-width="6"/>
+  <path d="M400 120 h100 l-22 44 h-56 z" fill="#3a2c1e" stroke="#f2b65c" stroke-width="3"/>
+  <circle cx="450" cy="180" r="30" fill="#ffe2a8"/>
+  <!-- table -->
+  <rect x="120" y="380" width="660" height="30" rx="8" fill="#3a2c1e"/>
+  <rect x="160" y="410" width="26" height="120" fill="#2e2318"/>
+  <rect x="714" y="410" width="26" height="120" fill="#2e2318"/>
+  <!-- tea stain -->
+  <ellipse cx="450" cy="386" rx="150" ry="14" fill="#8a5a33" opacity="0.3"/>
+  <!-- broken cup center -->
+  <g transform="translate(400,250)">
+    <path d="M0 60 h100 l-12 80 a38 38 0 0 1 -76 0 z" fill="#a9cfc7" stroke="#5d857b" stroke-width="4"/>
+    <path d="M50 60 L40 96 L60 120 L48 140" stroke="#33504a" stroke-width="4" fill="none"/>
+    <path d="M-8 60 l12 -14 l12 10 l12 -16 l12 12 l12 -12 l12 14 l14 -10 l8 16 z" fill="#101623" stroke="#5d857b" stroke-width="3"/>
+    <path d="M100 72 q40 6 34 36 q-4 26 -32 24" fill="none" stroke="#7fa99f" stroke-width="11" stroke-linecap="round"/>
+  </g>
+  <!-- shards -->
+  <g fill="#bfe0d8" stroke="#5d857b" stroke-width="3">
+    <path d="M300 372 l40 16 -28 28 -34 -18 z"/>
+    <path d="M560 366 l44 14 -20 30 -38 -16 z"/>
+    <path d="M470 392 l26 10 -14 20 -28 -10 z"/>
+    <path d="M380 396 l22 8 -10 18 -24 -8 z"/>
+  </g>
+  <!-- Lin Lan silhouette left, left hand reaching -->
+  <g transform="translate(150,180)">
+    <circle cx="70" cy="60" r="34" fill="#0d1220"/>
+    <path d="M36 56 q34 -52 68 0 q-6 -22 -34 -22 q-28 0 -34 22z" fill="#05080f"/>
+    <path d="M30 220 q0 -110 40 -110 q40 0 40 110 z" fill="#141c2e"/>
+    <!-- left arm extended to cup -->
+    <path d="M104 130 q120 30 200 120" stroke="#0d1220" stroke-width="26" fill="none" stroke-linecap="round"/>
+    <!-- gauze? no this is POST injury: red mark on right hand -->
+    <circle cx="30" cy="200" r="16" fill="#e8c39e"/>
+    <path d="M20 196 q10 5 20 0" stroke="#c94f4f" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- Zhou Yuan silhouette right with coat missing button -->
+  <g transform="translate(620,170)">
+    <circle cx="70" cy="56" r="34" fill="#0d1220"/>
+    <path d="M36 52 q34 -40 68 0 l-6 -18 q-28 -18 -56 0z" fill="#05080f"/>
+    <path d="M20 230 q0 -120 50 -120 q50 0 50 120 z" fill="#232833" stroke="#3a4150" stroke-width="2"/>
+    <!-- button placket dots, second missing -->
+    <circle cx="78" cy="130" r="6" fill="#d8c9a8"/>
+    <circle cx="78" cy="162" r="6" fill="#101623" stroke="#c94f4f" stroke-width="2"/>
+    <circle cx="78" cy="194" r="6" fill="#d8c9a8"/>
+    <circle cx="78" cy="222" r="6" fill="#d8c9a8"/>
+    <!-- arm frozen -->
+    <path d="M30 140 q-40 40 -30 90" stroke="#232833" stroke-width="24" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- title captions -->
+  <text x="450" y="520" text-anchor="middle" font-size="22" font-weight="700" fill="#f5ead6">S03 灯下碎杯 · 同一镜头编号下的两种剧情状态：PRE 右手完整杯 → POST 左手破杯</text>
+  <text x="450" y="548" text-anchor="middle" font-size="16" fill="#9fb0cc">镜头编号相同 ≠ 连续性接得上；必须按场次状态分别确认与拍摄</text>
+</svg>
